@@ -40,6 +40,8 @@ La salida del modelo se inyecta directamente en un cuadro de mando estructurado 
 * **Control de versiones:** Git & GitHub
 
 ---
+<img width="1427" height="802" alt="WhatsApp Image 2026-07-19 at 13 28 10" src="https://github.com/user-attachments/assets/5ef0197b-2ce6-4df8-8d78-c5296623a84a" />
+
 
 ## 📈 Conclusiones e Impacto
 Este producto permite que el departamento de retención focalice el 100% de sus esfuerzos comerciales diarios en una bolsa de riesgo específica identificada por la IA, optimizando los presupuestos de marketing de fidelización y securizando los ingresos mensuales recurrentes de la compañía.
